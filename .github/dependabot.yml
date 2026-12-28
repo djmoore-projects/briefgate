@@ -3,8 +3,10 @@ updates:
   - package-ecosystem: pip
     directory: /
     schedule: { interval: monthly }
+    cooldown: { default-days: 7 }  # skip brand new releases, in case one was hijacked
     groups: { python: { patterns: ["*"] } }
     ignore: [{ dependency-name: "*", update-types: ["version-update:semver-major"] }]  # major versions get upgraded by hand
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
+    cooldown: { default-days: 7 }  # skip brand new releases, in case one was hijacked
