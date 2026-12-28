@@ -1,0 +1,8 @@
+{
+ "cost": 0.001079,
+ "answer": {
+  "passage": "We conclude that Articles 17 and 24(2) of the Warsaw Convention permit compensation only for legally cognizable harm, but leave the specification of what harm is legally cognizable to the domestic law applicable under the forum's choice-of-law rules.",
+  "reason": "The Court held the opposite of the claim: the Convention does not define compensable harm, and courts must look to domestic law to decide what harms are recoverable. The brief's claim that courts don't look to domestic law is contradicted by the holding.",
+  "verdict": "does_not_support"
+ }
+}

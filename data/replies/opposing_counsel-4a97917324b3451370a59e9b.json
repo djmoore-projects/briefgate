@@ -1,0 +1,12 @@
+{
+ "cost": 0.0026324,
+ "tin": 25139,
+ "tout": 237,
+ "ms": 1625,
+ "tools": [],
+ "answer": {
+  "passage": "While legal conclusions can provide the framework of a complaint, they must be supported by factual allegations. When there are well-pleaded factual allegations, a court should assume their veracity and then determine whether they plausibly give rise to an entitlement to relief.",
+  "reason": "The opinion's own holding matches the claim: well-pleaded factual allegations are assumed true, legal conclusions are not, and the complaint must plausibly state a claim. The Reader's passage is accurate and the claim fairly characterizes it; the reporter-page citation to 556 U.S. 662 is not in the opinion text and cannot be verified from it, but that is a citation issue, not a substantive disagreement.",
+  "verdict": "supports"
+ }
+}

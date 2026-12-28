@@ -1,0 +1,8 @@
+{
+ "cost": 0.0006876,
+ "answer": {
+  "passage": "On a motion to dismiss for failure to state a claim, the court must construe the complaint in the light most favorable to the plaintiff, taking all her allegations as true and drawing all reasonable inferences from the complaint in her favor.",
+  "reason": "The passage is the court's own statement of the Rule 12(b)(6) standard, not one side's argument, and the claim paraphrases it accurately; the court then applied the rule but reversed by holding the claims fail under McRae, which does not undermine the standard itself.",
+  "verdict": "supports"
+ }
+}

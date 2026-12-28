@@ -1,0 +1,8 @@
+{
+ "cost": 0.005636100000000001,
+ "answer": {
+  "passage": "We therefore hold that a federal court sitting in a diversity action is required to apply the federal law of forum non conveniens when addressing motions to dismiss a plaintiff's case to a foreign forum.",
+  "reason": "The passage is the court's own holding, and it appears in the opinion with the word 'We therefore' rather than 'We hold that'. The Reader's passage differs only in that lead-in phrase. The substance matches the claim, so the Reader's verdict is correct.",
+  "verdict": "supports"
+ }
+}

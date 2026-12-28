@@ -1,0 +1,32 @@
+{
+ "cost": 0.001394,
+ "tin": 5445,
+ "tout": 1699,
+ "ms": 9454,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "In re Air Crash Disaster Near New Orleans, La.",
+    "citation": "821 F.2d 1147"
+   },
+   "result": "yes: Found: Trivelloni-Lorenzi v. Pan American World Airways, Inc. (1987)"
+  },
+  {
+   "name": "search_opinion",
+   "input": {
+    "case_name": "In re Air Crash Disaster Near New Orleans, La.",
+    "citation": "821 F.2d 1147",
+    "words": "automatic stay tolling statute of limitations Warsaw Convention article 28 forum non conveniens"
+   },
+   "result": "On August 22, 1983, Pan American did file its motion to dismiss plaintiffs\u2019 cases on the ground of forum non conveniens. In connection with the motion, Pan American stated that it would: (1) submit to jurisdiction of the courts of Uruguay, (2) concede liability, (3) waive any statute of limitations "
+  }
+ ],
+ "answer": {
+  "kind": "reword",
+  "case_name": "Trivelloni-Lorenzi v. Pan American World Airways, Inc.",
+  "citation": "821 F.2d 1147",
+  "claim": "A federal court sitting in a diversity action is required to apply the federal law of forum non conveniens when deciding whether to dismiss a plaintiff's case to a foreign forum.",
+  "why": "The citation 821 F.2d 1147 is printed for Trivelloni-Lorenzi v. Pan American World Airways, not the In re Air Crash Disaster case named in the original, and the opinion's Warsaw discussion concerns article 28(1) and forum non conveniens, not automatic-stay tolling of limitations."
+ }
+}

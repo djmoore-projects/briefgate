@@ -1,0 +1,8 @@
+{
+ "cost": 0.0046883,
+ "answer": {
+  "passage": "Despite its ratification and entry into force, we conclude that the Montreal Convention does not govern the appeal at bar and that we need not give the views expressed by various delegates at the Montreal Conference, especially to the extent that these views relate solely to the Montreal Convention itself, dispositive weight.",
+  "reason": "The court held the Montreal Convention does not govern this appeal because the accident and lawsuit predate its entry into force, so the claim that the court applied it to decide the appeal is contrary to the opinion. The Reader's quoted passage is accurate, though the Reader's reason slightly overstates by calling it a holding on entry into force rather than on temporal application.",
+  "verdict": "does_not_support"
+ }
+}

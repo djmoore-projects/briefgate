@@ -1,0 +1,8 @@
+{
+ "cost": 0.0055978,
+ "answer": {
+  "passage": "we hold the plaintiffs\u2019 causes of action were properly tried in a Louisiana federal court.",
+  "reason": "The Fifth Circuit held the opposite: it affirmed the district court's denial of Pan American's forum non conveniens motion and kept the cases in Louisiana, finding no available alternative forum. The claim reverses the outcome.",
+  "verdict": "does_not_support"
+ }
+}

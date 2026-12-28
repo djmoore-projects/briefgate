@@ -1,0 +1,12 @@
+{
+ "cost": 0.0018444000000000002,
+ "tin": 16894,
+ "tout": 310,
+ "ms": 1514,
+ "tools": [],
+ "answer": {
+  "passage": "Montreal Protocol No. 4, ratified by the Senate on September 28, 1998, amends Article 24 to read, in relevant part: \"In the carriage of passengers and baggage, any action for damages, however founded, can only be brought subject to the conditions and limits set out in this Convention ....\" Both parties agree that, under the amended Article 24, the Convention's preemptive effect is clear: The treaty precludes passengers from bringing actions under local law when they cannot establish air carrier liability under the treaty.",
+  "reason": "The opinion describes the Warsaw Convention and its uniformity goals, but it never mentions the Montreal Convention; the only related instrument discussed is Montreal Protocol No. 4, which amended Article 24. The claim's description of Montreal Convention purposes, like modernizing the Warsaw system and giving passengers greater certainty, does not appear.",
+  "verdict": "does_not_support"
+ }
+}

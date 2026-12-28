@@ -1,0 +1,31 @@
+{
+ "cost": 0.0011668000000000002,
+ "tin": 6088,
+ "tout": 1116,
+ "ms": 7432,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Varghese v. China Southern Airlines Co., Ltd.",
+    "citation": "925 F.3d 1339"
+   },
+   "result": "no: That page belongs to a different case: J.D. v. Azar."
+  },
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Varghese v. China Southern Airlines Co., Ltd.",
+    "citation": "925 F.3d 1148"
+   },
+   "result": "no: That page belongs to a different case: Gold Value Int'l Textile, Inc. v. Sanctuary Clothing, LLC."
+  }
+ ],
+ "answer": {
+  "kind": "remove",
+  "case_name": "Varghese v. China Southern Airlines Co., Ltd.",
+  "citation": "925 F.3d 1339",
+  "claim": "The limitations period under the Montreal Convention was tolled during the pendency of a bankruptcy proceeding, so the claims were timely, following Zicherman's rule for the Warsaw Convention.",
+  "why": "The citation 925 F.3d 1339 belongs to J.D. v. Azar, and my check of 925 F.3d 1148 also returned a different case, so I could not verify a real Varghese opinion at any citation to support a replacement or reworded holding."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "cost": 0.005616,
+ "answer": {
+  "passage": "We hold that a federal court sitting in a diversity action is required to apply the federal law of forum non conveniens when addressing motions to dismiss a plaintiff's case to a foreign forum.",
+  "reason": "The majority expressly holds this, after rejecting Louisiana law under Erie, and the claim matches that holding; the Reader's passage is verbatim and the holding is the court's own, not a party's argument.",
+  "verdict": "supports"
+ }
+}

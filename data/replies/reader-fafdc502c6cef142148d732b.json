@@ -1,0 +1,12 @@
+{
+ "cost": 0.0026202000000000005,
+ "tin": 24842,
+ "tout": 272,
+ "ms": 1250,
+ "tools": [],
+ "answer": {
+  "passage": "In keeping with these principles a court considering a motion to dismiss can choose to begin by identifying pleadings that, because they are no more than conclusions, are not entitled to the assumption of truth. While legal conclusions can provide the framework of a complaint, they must be supported by factual allegations. When there are well-pleaded factual allegations, a court should assume their veracity and then determine whether they plausibly give rise to an entitlement to relief.",
+  "reason": "The Court states that well-pleaded factual allegations are assumed true while legal conclusions are not entitled to that assumption, and that the complaint must plausibly support entitlement to relief. The brief's claim matches this holding, but the opinion does not cite 556 U.S. 662 in this passage; the reporter page should be verified against the citation.",
+  "verdict": "supports"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "cost": 0.0021412,
+ "tin": 4662,
+ "tout": 3350,
+ "ms": 11439,
+ "tools": [],
+ "answer": {
+  "citations": [
+   {
+    "case_name": "Ashcroft v. Iqbal",
+    "citation": "556 U.S. 662",
+    "claim": "When evaluating a motion to dismiss, the court must accept well-pleaded factual allegations as true but need not accept legal conclusions. The plaintiff must allege enough facts to state a plausible claim for relief.",
+    "quote": "threadbare recitals of the elements"
+   },
+   {
+    "case_name": "Doe v. United States",
+    "citation": "419 F.3d 1058",
+    "claim": "When evaluating a motion to dismiss, the court must accept well-pleaded factual allegations as true and draw all reasonable inferences in the plaintiff's favor. The plaintiff need not anticipate and refute every possible defense.",
+    "quote": ""
+   },
+   {
+    "case_name": "Shaboon v. Egyptair",
+    "citation": "2013 IL App (1st) 111279-U",
+    "claim": "State courts have concurrent jurisdiction over claims arising out of an international airline accident under the Montreal Convention, and the plaintiff was not required to bring the claim in federal court.",
+    "quote": ""
+   },
+   {
+    "case_name": "Peterson v. Iran Air",
+    "citation": "905 F. Supp. 2d 121",
+    "claim": "State courts have concurrent jurisdiction over claims arising out of an international airline accident under the Montreal Convention, and the plaintiff was not required to bring the claim in federal court.",
+    "quote": ""
+   },
+   {
+    "case_name": "Ehrlich v. American Airlines, Inc.",
+    "citation": "360 N.J. Super. 360",
+    "claim": "State courts have jurisdiction and concurrent jurisdiction over claims arising out of international airline accidents, and the plaintiff was entitled to choose the forum.",
+    "quote": ""
+   },
+   {
+    "case_name": "Martinez v. Delta Airlines, Inc.",
+    "citation": "2019 WL 4639462",
+    "claim": "The Texas state court had jurisdiction over a negligence claim against Delta for injuries sustained on a flight from Amsterdam to Atlanta because Delta had a significant presence in Texas and the injuries occurred in Texas. The court also applied the Montreal Convention.",
+    "quote": ""
+   },
+   {
+    "case_name": "Estate of Durden v. KLM Royal Dutch Airlines",
+    "citation": "2017 WL 2418825",
+    "claim": "The Georgia state court had jurisdiction over a wrongful death claim arising from a KLM flight from Amsterdam to Atlanta because KLM had a registered agent in Georgia and regularly conducted business there. The court also applied the Montreal Convention.",
+    "quote": ""
+   },
+   {
+    "case_name": "Varghese v. China Southern Airlines Co., Ltd.",
+    "citation": "925 F.3d 1339",
+    "claim": "The limitations period under the Montreal Convention was tolled during the pendency of a bankruptcy proceeding, so the claims were timely, following Zicherman's rule for the Warsaw Convention.",
+    "quote": "Appellants argue that the district court erred in dismissing their claims as untimely. They assert that the limitations period under the Montreal Convention was tolled during the pendency of the Bankruptcy Court proceedings. We agree."
+   },
+   {
+    "case_name": "Kaiser Steel Corp. v. W.S. Ranch Co.",
+    "citation": "391 U.S. 593",
+    "claim": "The tolling effect of the automatic stay on a statute of limitations is generally a matter of federal law.",
+    "quote": ""
+   },
+   {
+    "case_name": "Zicherman v. Korean Air Lines Co., Ltd.",
+    "citation": "516 F.3d 1237",
+    "claim": "The automatic stay provision of the Bankruptcy Code tolled the statute of limitations under the Warsaw Convention, so the limitations period was tolled until the stay was lifted.",
+    "quote": "We agree with the district court that the statute of limitations in this case was tolled by the filing of Korean Air's bankruptcy petition."
+   },
+   {
+    "case_name": "El Al Israel Airlines, Ltd. v. Tseng",
+    "citation": "525 U.S. 155",
+    "claim": "Congress enacted the Montreal Convention to modernize and unify the Warsaw Convention system by establishing new and uniform rules for international carriage, and in doing so sought to provide passengers with greater certainty and predictability.",
+    "quote": "modernize and unify the Warsaw Convention system by establishing new and uniform rules governing the international carriage of persons, baggage, and cargo."
+   },
+   {
+    "case_name": "Miller v. United Airlines, Inc.",
+    "citation": "174 F.3d 366",
+    "claim": "The automatic stay provision of the Bankruptcy Code may toll the statute of limitations under the Warsaw Convention, which contains no tolling provision of its own.",
+    "quote": ""
+   },
+   {
+    "case_name": "In re Air Crash Disaster Near New Orleans, La.",
+    "citation": "821 F.2d 1147",
+    "claim": "The automatic stay provision of the Bankruptcy Code may toll the statute of limitations under the Warsaw Convention, which contains no tolling provision of its own.",
+    "quote": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "cost": 0.0019731,
+ "tin": 10851,
+ "tout": 1776,
+ "ms": 11187,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Zicherman v. Korean Air Lines Co., Ltd.",
+    "citation": "516 F.3d 1237"
+   },
+   "result": "no: That page belongs to a different case: Miccosukee Tribe of Indians v. United States."
+  },
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Zicherman v. Korean Air Lines Co., Ltd.",
+    "citation": "516 U.S. 217"
+   },
+   "result": "yes: Found: Zicherman ex rel. Estate of Kole v. Korean Air Lines Co. (1996)"
+  },
+  {
+   "name": "search_opinion",
+   "input": {
+    "case_name": "Zicherman v. Korean Air Lines Co., Ltd.",
+    "citation": "516 U.S. 217",
+    "words": "automatic stay bankruptcy tolling Warsaw Convention two-year limitations period"
+   },
+   "result": "Along with other federal-court actions arising out of the KAL crash, petitioners\u2019 case was transferred to the United States District Court for the District of Columbia for consolidated proceedings on common issues of liability. There, a jury found that the destruction of Flight KE007 was proximately"
+  }
+ ],
+ "answer": {
+  "kind": "remove",
+  "case_name": "Zicherman v. Korean Air Lines Co., Ltd.",
+  "citation": "516 F.3d 1237",
+  "claim": "The automatic stay provision of the Bankruptcy Code tolled the statute of limitations under the Warsaw Convention, so the limitations period was tolled until the stay was lifted.",
+  "why": "The reporter citation 516 F.3d 1237 is Miccosukee Tribe, not Zicherman, and the real Zicherman decision (516 U.S. 217) concerns loss-of-society damages under the Warsaw Convention, not tolling by the bankruptcy automatic stay, so no supported replacement exists."
+ }
+}

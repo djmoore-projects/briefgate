@@ -1,0 +1,8 @@
+{
+ "cost": 0.0018142,
+ "answer": {
+  "passage": "We therefore hold that recovery for a personal injury suffered \"on board [an] aircraft or in the course of any of the operations of embarking or disembarking,\" Art. 17, 49 Stat. 3018, if not allowed under the Convention, is not available at all.",
+  "reason": "The majority holds the Convention precludes local-law personal injury claims when the Convention does not permit recovery, so the claim that a passenger may sue under state tort law after falling outside the Convention is contrary to the holding; the Reader's verdict is correct, though its reason mislabels the quoted holding as applying to local law remedies generally rather than as the court's own conclusion.",
+  "verdict": "does_not_support"
+ }
+}

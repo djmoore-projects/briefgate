@@ -1,0 +1,12 @@
+{
+ "cost": 0.00030320000000000005,
+ "tin": 2067,
+ "tout": 193,
+ "ms": 1256,
+ "tools": [],
+ "answer": {
+  "passage": "The state law issue which is crucial in this case is one of vital concern in the arid State of New Mexico, where water is one of the most valuable natural resources. The issue, moreover, is a truly novel one.",
+  "reason": "The per curiam holds that a federal court should stay its action where a crucial, novel state-law issue of vital state concern exists, and it identifies water rights as such an issue. The opinion ties this holding to the specific facts, so the claim's general 'may stay' rule is a fair but somewhat broader statement than the opinion expressly makes.",
+  "verdict": "supports"
+ }
+}

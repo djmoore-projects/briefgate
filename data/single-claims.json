@@ -1,0 +1,77 @@
+{
+ "cost": 0.0921817,
+ "answer": {
+  "answers": [
+   {
+    "id": 0,
+    "verdict": "supports",
+    "passage": "Where, as here, an airplane crash occurs on the high seas, DOHSA supplies the substantive United States law. Because DOHSA permits only pecuniary damages, petitioners are not entitled to recover for loss of society."
+   },
+   {
+    "id": 1,
+    "verdict": "does_not_support",
+    "passage": "but leave the specification of what harm is legally cognizable to the domestic law applicable under the forum"
+   },
+   {
+    "id": 2,
+    "verdict": "supports",
+    "passage": "we hold that the Warsaw Convention precludes a passenger from maintaining an action for personal injury damages under local law when her claim does not satisfy the conditions for liability under the Convention."
+   },
+   {
+    "id": 3,
+    "verdict": "supports",
+    "passage": "for injuries arising outside of that scope"
+   },
+   {
+    "id": 4,
+    "verdict": "supports",
+    "passage": "Threadbare recitals of the elements of a cause of action, supported by mere conclusory statements, do not suffice."
+   },
+   {
+    "id": 5,
+    "verdict": "does_not_support",
+    "passage": "His pleadings thus do not meet the standard necessary to comply with Rule 8."
+   },
+   {
+    "id": 6,
+    "verdict": "supports",
+    "passage": "The Court of Appeals erred in refusing to stay its hand."
+   },
+   {
+    "id": 7,
+    "verdict": "does_not_support",
+    "passage": ""
+   },
+   {
+    "id": 8,
+    "verdict": "supports",
+    "passage": "Our exhaustive examination of these sources leads us to conclude that a carrier may be held liable under Article 17 for mental injuries only if they are caused by bodily injuries."
+   },
+   {
+    "id": 9,
+    "verdict": "does_not_support",
+    "passage": "we conclude that the Montreal Convention does not govern the appeal at bar"
+   },
+   {
+    "id": 10,
+    "verdict": "supports",
+    "passage": "to apply the federal law of forum non conveniens when addressing motions to dismiss"
+   },
+   {
+    "id": 11,
+    "verdict": "does_not_support",
+    "passage": "we do not find that the district court abused its discretion in denying Pan American"
+   },
+   {
+    "id": 12,
+    "verdict": "supports",
+    "passage": "the court must construe the complaint in the light most favorable to the plaintiff, taking all her allegations as true and drawing all reasonable inferences from the complaint in her favor."
+   },
+   {
+    "id": 13,
+    "verdict": "does_not_support",
+    "passage": "The judgment of the district court is REVERSED."
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "cost": 0.0008212,
+ "tin": 3807,
+ "tout": 881,
+ "ms": 6079,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Miller v. United Airlines, Inc.",
+    "citation": "174 F.3d 366"
+   },
+   "result": "no: That page belongs to a different case: Greenleaf v. Garlock, Inc."
+  },
+  {
+   "name": "search_opinion",
+   "input": {
+    "case_name": "Miller v. United Airlines, Inc.",
+    "citation": "174 F.3d 366",
+    "words": "automatic stay bankruptcy tolling Warsaw Convention statute of limitations"
+   },
+   "result": "no: That page belongs to a different case: Greenleaf v. Garlock, Inc."
+  }
+ ],
+ "answer": {
+  "kind": "remove",
+  "case_name": "Miller v. United Airlines, Inc.",
+  "citation": "174 F.3d 366",
+  "claim": "The automatic stay provision of the Bankruptcy Code may toll the statute of limitations under the Warsaw Convention, which contains no tolling provision of its own.",
+  "why": "The checker confirmed that 174 F.3d 366 is Greenleaf v. Garlock, Inc., not Miller v. United Airlines, and I could not verify a correct citation for Miller or confirm that it holds the stated proposition, so the citation and claim should be removed."
+ }
+}

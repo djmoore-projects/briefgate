@@ -1,0 +1,12 @@
+{
+ "cost": 0.000323,
+ "tin": 2035,
+ "tout": 239,
+ "ms": 1467,
+ "tools": [],
+ "answer": {
+  "passage": "I concur solely on the ground that this case presents one of the \u201cnarrowly limited \u2018special circumstances\u2019 \u201d which justify the invocation of \u201c[t]he judge-made doctrine of abstention,\u201d",
+  "reason": "The majority frames the stay as justified by the vital, novel state issue, while Brennan's concurrence stresses that abstention in diversity cases is improper absent special circumstances, so the claim's broad 'may stay' rule is narrower than the opinion's holding, which is tied to this case's facts. The Reader's 'supports' verdict overstates the opinion's generality; the claim states a general rule the opinion does not announce.",
+  "verdict": "unclear"
+ }
+}

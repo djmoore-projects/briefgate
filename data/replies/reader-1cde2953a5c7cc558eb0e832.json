@@ -1,0 +1,8 @@
+{
+ "cost": 0.0002698,
+ "answer": {
+  "passage": "The Court of Appeals erred in refusing to stay its hand. The state law issue which is crucial in this case is one of vital concern in the arid State of New Mexico, where water is one of the most valuable natural resources.",
+  "reason": "The opinion addresses abstention and staying federal proceedings pending state court resolution of state law issues, not the tolling effect of a bankruptcy stay on limitations periods. Nothing in it mentions bankruptcy, tolling, or federal versus state law on limitations.",
+  "verdict": "does_not_support"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "cost": 0.0006445,
+ "answer": {
+  "passage": "The judgment of the district court is REVERSED.",
+  "reason": "The Ninth Circuit reversed the district court's judgment for Doe and upheld the TRICARE abortion funding limit under rational basis review, so the brief's claim that it affirmed judgment for the plaintiff and struck the limit down is contrary to the opinion.",
+  "verdict": "does_not_support"
+ }
+}

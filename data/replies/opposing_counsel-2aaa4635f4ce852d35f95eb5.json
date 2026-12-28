@@ -1,0 +1,12 @@
+{
+ "cost": 0.0018454,
+ "tin": 17229,
+ "tout": 245,
+ "ms": 1325,
+ "tools": [],
+ "answer": {
+  "passage": "The cardinal purpose of the Warsaw Convention, we have observed, is to \"achiev[e] uniformity of rules governing claims arising from international air transportation.\" Floyd, 499 U. S., at 552; see Zicherman, 516 U. S., at 230.",
+  "reason": "The opinion never mentions the Montreal Convention as a 1999-era modernization of the Warsaw system; it only discusses Montreal Protocol No. 4, which amended Article 24 and clarified exclusivity rather than establishing new uniform rules or greater passenger certainty. The Reader's verdict is correct: the claim's description of Montreal Convention purposes has no support in the opinion.",
+  "verdict": "does_not_support"
+ }
+}

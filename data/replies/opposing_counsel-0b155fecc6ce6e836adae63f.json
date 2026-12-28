@@ -1,0 +1,12 @@
+{
+ "cost": 0.0018372,
+ "tin": 17062,
+ "tout": 262,
+ "ms": 1722,
+ "tools": [],
+ "answer": {
+  "passage": "We therefore hold that recovery for a personal injury suffered \"on board [an] aircraft or in the course of any of the operations of embarking or disembarking,\" Art. 17, 49 Stat. 3018, if not allowed under the Convention, is not available at all.",
+  "reason": "The Reader's passage is the court's own holding and supports exclusivity, but the claim adds that psychic injury without bodily injury is non-recoverable under Article 17, which the opinion says in its text: Tseng 'sustained no bodily injury' and the Convention yields no compensation for solely psychic injuries, and the Court expressly relies on Floyd for that point. The claim is therefore accurately supported by the opinion as a whole, not merely by the Reader's passage.",
+  "verdict": "supports"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "cost": 0.0056418,
+ "tin": 55523,
+ "tout": 179,
+ "ms": 2060,
+ "tools": [],
+ "answer": {
+  "passage": "We therefore hold that a federal court sitting in a diversity action is required to apply the federal law of forum non conveniens when addressing motions to dismiss a plaintiff's case to a foreign forum.",
+  "reason": "The opinion contains no discussion of the Bankruptcy Code automatic stay or of statute-of-limitations tolling under Warsaw; its Warsaw analysis addresses whether article 28(1) bars forum non conveniens dismissal, so the claim is not supported.",
+  "verdict": "does_not_support"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "cost": 0.005617,
+ "tin": 55330,
+ "tout": 168,
+ "ms": 1232,
+ "tools": [],
+ "answer": {
+  "passage": "The Warsaw Convention of 1929 is a multilateral treaty that regulates claims for damages and other disputes which arise between passengers and international air carriers.",
+  "reason": "The opinion never addresses automatic-stay tolling of a limitations period under the Bankruptcy Code or any tolling question under Warsaw. Its Warsaw discussion concerns whether article 28(1) bars forum non conveniens dismissal, so the claim is not supported.",
+  "verdict": "does_not_support"
+ }
+}

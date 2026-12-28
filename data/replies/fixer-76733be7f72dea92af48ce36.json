@@ -1,0 +1,32 @@
+{
+ "cost": 0.0009540000000000001,
+ "tin": 5190,
+ "tout": 870,
+ "ms": 5062,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Kaiser Steel Corp. v. W.S. Ranch Co.",
+    "citation": "391 U.S. 593"
+   },
+   "result": "yes: Found: Kaiser Steel Corp. v. W. S. Ranch Co. (1968)"
+  },
+  {
+   "name": "search_opinion",
+   "input": {
+    "case_name": "Kaiser Steel Corp. v. W.S. Ranch Co.",
+    "citation": "391 U.S. 593",
+    "words": "federal court stay its hand pending state court resolution of state law question abstention"
+   },
+   "result": "The Court of Appeals erred in refusing to stay its hand. The state law issue which is crucial in this case is one of vital concern in the arid State of New Mexico, where water is one of the most valuable natural resources. The issue, moreover, is a truly novel one. The question will eventually have "
+  }
+ ],
+ "answer": {
+  "kind": "reword",
+  "case_name": "Kaiser Steel Corp. v. W.S. Ranch Co.",
+  "citation": "391 U.S. 593",
+  "claim": "A federal court in a diversity suit may stay its own action pending a state court's resolution of a crucial, novel state-law question of vital state concern, such as the scope of the state constitutional \"public use\" limit on water-related takings.",
+  "why": "The case is real and the Court held that the Court of Appeals erred in refusing to stay its hand and remanded with directions to stay the action pending the New Mexico declaratory judgment suit, so this reworded holding is supported by the opinion, while the original tolling-of-limitations claim is not."
+ }
+}

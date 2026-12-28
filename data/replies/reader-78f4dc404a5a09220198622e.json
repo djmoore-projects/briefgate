@@ -1,0 +1,12 @@
+{
+ "cost": 0.0006835,
+ "tin": 5915,
+ "tout": 184,
+ "ms": 1156,
+ "tools": [],
+ "answer": {
+  "passage": "On a motion to dismiss for failure to state a claim, the court must construe the complaint in the light most favorable to the plaintiff, taking all her allegations as true and drawing all reasonable inferences from the complaint in her favor.",
+  "reason": "The opinion states the accept-as-true and reasonable-inferences standard for motions to dismiss, which matches the first sentence of the claim. The opinion says nothing about a plaintiff not needing to anticipate and refute defenses, so the second sentence is unsupported.",
+  "verdict": "unclear"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "cost": 0.0007139,
+ "tin": 6124,
+ "tout": 203,
+ "ms": 990,
+ "tools": [],
+ "answer": {
+  "passage": "Moreover, \"a complaint should not be dismissed for failure to state a claim unless it appears beyond doubt that the plaintiff can prove no set of facts in support of his claim which would entitle him to relief.\"",
+  "reason": "The opinion does not say a plaintiff need not anticipate and refute every defense; that second sentence of the claim has no support in the opinion. The first sentence about accepting allegations as true and drawing reasonable inferences is supported by the Reader's passage, so the Reader's unclear verdict on the full claim is defensible rather than wrong.",
+  "verdict": "unclear"
+ }
+}

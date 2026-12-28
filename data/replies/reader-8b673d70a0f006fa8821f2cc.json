@@ -1,0 +1,12 @@
+{
+ "cost": 0.00027580000000000004,
+ "tin": 1823,
+ "tout": 187,
+ "ms": 887,
+ "tools": [],
+ "answer": {
+  "passage": "The state law issue which is crucial in this case is one of vital concern in the arid State of New Mexico, where water is one of the most valuable natural resources. The issue, moreover, is a truly novel one.",
+  "reason": "The Court stayed the federal action because the crucial state-law question was both vital to New Mexico's water resources and truly novel, and a state declaratory action was already pending. The claim's general rule is supported, though the opinion frames the stay as a response to special circumstances rather than announcing a broad rule for all diversity suits.",
+  "verdict": "supports"
+ }
+}

@@ -1,0 +1,10 @@
+# secrets
+.env
+.env.*
+!.env.example
+# everything a run writes: pasted briefs, model replies, costs, traces
+runs/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

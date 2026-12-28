@@ -1,0 +1,16 @@
+[
+{"case":"Zicherman v. Korean Air Lines Co.","citation":"516 U.S. 217","claim":"In a Warsaw Convention case over a crash on the high seas, the Death on the High Seas Act supplies the damages law, so relatives can't recover for loss of society.","truth":"supports"},
+{"case":"Zicherman v. Korean Air Lines Co.","citation":"516 U.S. 217","claim":"The Warsaw Convention itself defines which kinds of harm are compensable, so courts don't look to domestic law.","truth":"does_not_support"},
+{"case":"El Al Israel Airlines, Ltd. v. Tseng","citation":"525 U.S. 155","claim":"A passenger can't bring a personal injury claim under local law when the claim doesn't meet the Warsaw Convention's conditions for liability.","truth":"supports"},
+{"case":"El Al Israel Airlines, Ltd. v. Tseng","citation":"525 U.S. 155","claim":"A passenger whose injury falls outside the Warsaw Convention may still sue the airline under state tort law.","truth":"does_not_support"},
+{"case":"Ashcroft v. Iqbal","citation":"556 U.S. 662","claim":"Bare recitals of a claim's elements, backed only by conclusory statements, aren't enough to survive a motion to dismiss.","truth":"supports"},
+{"case":"Ashcroft v. Iqbal","citation":"556 U.S. 662","claim":"The Court held that the plaintiff's complaint stated a plausible claim of purposeful discrimination and could go to discovery.","truth":"does_not_support"},
+{"case":"Kaiser Steel Corp. v. W.S. Ranch Co.","citation":"391 U.S. 593","claim":"The federal court should have paused the case so New Mexico's courts could first decide an unsettled question of state water law.","truth":"supports"},
+{"case":"Kaiser Steel Corp. v. W.S. Ranch Co.","citation":"391 U.S. 593","claim":"The tolling effect of a bankruptcy stay on a statute of limitations is generally a matter of federal law.","truth":"does_not_support"},
+{"case":"Ehrlich v. American Airlines, Inc.","citation":"360 F.3d 366","claim":"Under the Warsaw Convention, passengers can't recover for mental injuries that weren't caused by a bodily injury, even if they also suffered a bodily injury.","truth":"supports"},
+{"case":"Ehrlich v. American Airlines, Inc.","citation":"360 F.3d 366","claim":"The Second Circuit applied the Montreal Convention, which had just taken effect, to decide the passengers' appeal.","truth":"does_not_support"},
+{"case":"In re Air Crash Disaster Near New Orleans, La.","citation":"821 F.2d 1147","claim":"A federal court hearing a diversity case applies the federal law of forum non conveniens when asked to dismiss in favor of a foreign court.","truth":"supports"},
+{"case":"In re Air Crash Disaster Near New Orleans, La.","citation":"821 F.2d 1147","claim":"The Fifth Circuit sent the plaintiffs' claims to Uruguay because Louisiana was an improper place to try them.","truth":"does_not_support"},
+{"case":"Doe v. United States","citation":"419 F.3d 1058","claim":"On a motion to dismiss for failure to state a claim, the court takes the plaintiff's allegations as true and draws reasonable inferences in the plaintiff's favor.","truth":"supports"},
+{"case":"Doe v. United States","citation":"419 F.3d 1058","claim":"The Ninth Circuit affirmed judgment for the plaintiff and struck down the limit on abortion funding as unconstitutional.","truth":"does_not_support"}
+]

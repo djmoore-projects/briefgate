@@ -1,0 +1,8 @@
+{
+ "cost": 0.005590100000000001,
+ "answer": {
+  "passage": "The Fifth Circuit sent the plaintiffs' claims to Uruguay",
+  "reason": "The opinion holds the opposite: the en banc court affirmed the district court's denial of Pan American's motion to dismiss for forum non conveniens and kept the cases in Louisiana federal court, finding no alternative forum was available to all defendants.",
+  "verdict": "does_not_support"
+ }
+}

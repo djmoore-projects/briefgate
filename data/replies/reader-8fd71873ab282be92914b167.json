@@ -1,0 +1,8 @@
+{
+ "cost": 0.0006491,
+ "answer": {
+  "passage": "On a motion to dismiss for failure to state a claim, the court must construe the complaint in the light most favorable to the plaintiff, taking all her allegations as true and drawing all reasonable inferences from the complaint in her favor.",
+  "reason": "The court states this standard in its de novo review of the motion to dismiss, so the claim accurately describes the rule the court applied.",
+  "verdict": "supports"
+ }
+}

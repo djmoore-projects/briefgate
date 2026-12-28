@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Briefgate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--night:#141a18;--lift:#2b3633;--wall:#2f3b38;--on:#e9ece8;--dim:#9aa7a1;--ink:#151816;--soft:#5b635e;--paper:#fdfcf9;--tint:#f4f2ec;--line:#dedcd5;
+--red:#9a3226;--redbg:#f6dfda;--green:#2c6148;--greenbg:#dcebe2;--amber:#7a540a;--amberbg:#f5e8c9;
+--se:"Libre Caslon Text",Baskerville,Georgia,serif;--ease:cubic-bezier(0,0,.2,1)}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--night);color:var(--ink);font:400 15px/21px "Instrument Sans",-apple-system,"Helvetica Neue",Arial,sans-serif;display:grid;grid-template-columns:272px minmax(0,1fr) 460px;overflow:hidden}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,h4,p,blockquote{margin:0}
+button:focus-visible,textarea:focus-visible,input:focus-visible,mark:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.side button:focus-visible{outline-color:#fff}
+.btn{border:1px solid var(--ink);background:none;border-radius:4px;padding:10px 16px;font-weight:500;line-height:1.15;transition:background-color .3s var(--ease)}.btn:hover{background:var(--tint)}
+.btn.main{background:var(--ink);color:#fff}.btn.main:hover{background:#38403c}.btn:disabled{opacity:.6;cursor:default}
+.seg{display:inline-flex;gap:16px}.seg button{background:none;border:0;border-bottom:1.5px solid transparent;padding:4px 0;color:var(--soft)}.seg button[aria-pressed=true]{color:var(--ink);border-color:var(--ink);font-weight:600}
+.side{color:var(--on);padding:24px 16px 18px 22px;display:flex;flex-direction:column;gap:16px;overflow:auto}
+.side h1{font:400 23px/27px var(--se)}.side .mut{color:var(--dim);font-size:14px;line-height:19px}#title{margin-top:3px}
+.side .btn{border-color:var(--dim)}.side .btn:hover{background:var(--lift)}.side .btn.main{background:var(--on);border-color:var(--on);color:var(--night);width:100%;margin-bottom:8px}.side .btn.main:hover{background:#fff}
+#team{display:grid;gap:16px}.org{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;margin:0 0 0 -10px}
+.ag{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;text-align:left;border:0;background:none;border-radius:4px;padding:5px 10px;transition:background-color .25s var(--ease)}.ag:hover{background:#1e2724}
+.ag b{font-weight:500}.ag i{font-style:normal;color:var(--dim);font-size:14px}.ag span{grid-column:1/-1;color:var(--dim);font-size:14px;line-height:18px;height:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.ag.boss b{font:400 15px/21px var(--se)}.ag.w{margin-left:14px}.ag.on{background:var(--lift)}.ag.on span,.ag.on i{color:#fff}
+.set{margin-top:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.set .btn{padding:7px 11px;margin-left:auto}.set .seg button{color:var(--dim)}.set .seg button[aria-pressed=true]{color:#fff;border-color:#fff}
+.wall{position:relative;background:var(--wall);overflow:hidden}.wall canvas{position:absolute;inset:0;width:100%;height:100%}
+.paper{position:absolute;inset:34px 40px 0;background:var(--paper);overflow:auto;border-radius:3px 3px 0 0;box-shadow:0 18px 50px rgb(0 0 0/.35)}
+#brief{max-width:640px;margin:0 auto;padding:54px 34px 45vh;font:400 17px/33px var(--se)}#brief h2{font:400 21px/32px var(--se);text-align:center;margin:10px 0 24px}#brief p{margin-bottom:22px}
+mark{color:inherit;background:none;border-radius:2px;padding:3px;margin:0 -3px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-color .35s,color .35s}
+mark.c-red{background:var(--redbg);color:var(--red);text-decoration:line-through;text-decoration-thickness:1.5px}mark.c-green{background:var(--greenbg);color:var(--green)}mark.c-amber{background:var(--amberbg);color:var(--amber)}mark.c-gone{color:var(--soft);text-decoration:line-through}mark.sel{box-shadow:0 0 0 2px var(--ink)}
+.panel{background:var(--paper);display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}.sum{padding:22px 24px 0;border-bottom:1px solid var(--line)}
+.who{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}.lab,.mut{color:var(--soft)}#say{font:400 24px/32px var(--se);margin:17px 0 16px;min-height:64px;text-wrap:balance}
+.tabs{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:14.5px}.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:5px 0 10px;color:var(--soft)}.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink);font-weight:600}
+.body{overflow:auto;padding:20px 24px 44px}.body h3{font:400 20px/28px var(--se);margin-bottom:6px}.body h4{font-weight:500;color:var(--soft);margin:20px 0 4px}.body p+p,.body p+.btn,.body p+input{margin-top:10px}
+.row{display:grid;grid-template-columns:38px minmax(0,1fr);width:calc(100% + 48px);margin:0 -24px;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:14px 24px;transition:background-color .3s var(--ease)}.row:first-child{margin-top:-20px}.row:hover{background:var(--tint)}.row b{font:400 17px/24px var(--se);display:block}.row .mut{line-height:24px}
+.row.new{animation:land .45s var(--ease)}@keyframes land{from{opacity:0;transform:translateX(18px)}}
+u.tag{text-decoration:none;font-weight:600}.tag.c-red{color:var(--red)}.tag.c-green{color:var(--green)}.tag.c-amber{color:var(--amber)}.tag.c-gray,.tag.c-gone{color:var(--soft)}
+blockquote{font:400 15.5px/26px var(--se);margin-bottom:6px}.acts{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.box{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}.box h4:first-child{margin-top:0}.box p+.btn{margin-top:12px}
+textarea,input[type=text]{width:100%;border:1px solid #8d938e;border-radius:4px;background:#fff;padding:9px 11px}textarea{resize:vertical}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px;line-height:19px;font-variant-numeric:tabular-nums}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:7px 8px 7px 0}td:last-child{white-space:nowrap}th{font-weight:500;color:var(--soft)}
+.log{display:grid;grid-template-columns:auto 104px minmax(0,1fr);gap:7px 10px;font-size:14px;line-height:19px;overflow-wrap:anywhere}.log b{font-weight:500}
+#toast{display:none;position:fixed;right:500px;bottom:24px;width:412px;max-width:calc(100vw - 32px);background:var(--ink);color:#fff;border-radius:4px;padding:16px 20px;z-index:9}#toast b{font-weight:500}#toast ul{margin:8px 0 0;padding-left:18px}
+dialog{border:0;border-radius:4px;background:var(--paper);color:var(--ink);width:min(700px,94vw);max-height:86vh;padding:32px 38px}dialog::backdrop{background:rgb(15 20 18/.55)}dialog pre{white-space:pre-wrap;font:inherit;line-height:23px;margin:0 0 20px}dialog pre b{font:400 19px/27px var(--se)}a{color:inherit;text-underline-offset:3px}
+@media(max-width:1200px){body{grid-template-columns:240px minmax(0,1fr) 390px}.paper{inset:24px 22px 0}#toast{right:410px}#brief{padding:40px 24px 45vh}}
+@media(max-width:900px){html,body{height:auto}body{display:block;overflow:auto}.side{padding:20px 18px;overflow:visible}.org{grid-template-columns:1fr 1fr;margin:0 -8px}.ag{padding:8px}.ag.boss{grid-column:1/-1}.ag.w{margin:0}.set .btn,.btn,.tabs button,.seg button{min-height:44px}.wall{height:74vh}.paper{inset:16px 14px 0}#brief{padding:26px 20px 40vh}.panel{display:block}.body{overflow:visible}.sum{padding:22px 18px 0}.body{padding:20px 18px 44px}th,td{padding-right:5px;font-size:13px}.row{margin:0 -18px;width:calc(100% + 36px);padding:14px 18px}#toast{left:16px;right:16px;bottom:16px;width:auto}dialog{padding:22px 20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<aside class="side"><div><h1>Briefgate</h1><div class="mut" id="title"></div></div>
+<section id="team" aria-label="The agent team"></section>
+<div class="set"><span class="seg" id="mode"></span><button class="btn" id="reset">Start over</button></div></aside>
+<main class="wall"><canvas aria-hidden="true"></canvas><section class="paper" aria-label="The brief" tabindex="-1"><div id="brief"></div></section></main>
+<section class="panel" aria-label="Decisions"><div class="sum"><div class="who"><span class="lab">You are the</span><span class="seg" id="roles"></span></div><h2 id="say" aria-live="polite"></h2><div class="tabs" role="tablist" id="tabs"></div></div><div class="body" id="body"></div></section>
+<div id="toast" role="status"></div><dialog id="dlg"></dialog>
+<script>
+const $=q=>document.querySelector(q),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S=null,role="associate",live=false,tab="todo",sel=null,proof=[],drafts={},lastBrief="",P=null,fresh=new Set(),lit={};
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches,put=(q,h)=>{const e=$(q);if(e.h!==h){e.h=h;e.innerHTML=h}},busy=i=>["queued","working"].includes(i.status),seen=i=>!P||P.shown.has(i.id);
+const ROLES={associate:"Associate",paralegal:"Paralegal",partner:"Partner"};
+const name=w=>S.org.find(o=>o[0]==w)?.[1]||ROLES[w]||w;
+/* A color always comes with a word: red is a problem, green holds up, amber needs a person. */
+function look(i){if(!seen(i))return["gray","Checking"];if(i.resolution)return i.resolution.action=="removed"?["gone","Removed"]:["green",i.resolution.action=="found by hand"?"Found by hand":"Kept by the partner"];
+ return{queued:["gray","Waiting"],working:["gray","Checking"],cleared:["green",i.owner?"Holds up":"Confirmed"],problem:["red",/^The partner disagreed/.test(i.stage)?"Sent back":i.lookup?.found=="no"?"Wrong case":"Doesn't say that"],cant_verify:["amber","Can't verify"],dispute:["amber","Partner's call"],needs_live:["amber","Needs a live check"]}[i.status]}
+function say(){const I=S.items,n=f=>I.filter(f).length,open=x=>n(i=>i.status==x&&i.owner&&!i.resolution),p=(k,one,many)=>k?[`${k} ${k>1?many:one}.`]:[];
+ if(S.signed)return`Signed off by the partner, ${S.signed}.`;if(!S.started)return"Is every case in this brief real, and does it say what we claim?";
+ if(P)return"The team is reading.";if(S.running){const b=I.filter(busy);return b.length==1?`Checking #${b[0].id} again.`:"The team is reading."}
+ const done=n(i=>!i.owner);if(done==I.length)return I.length?"Every citation is settled.":"No citations found.";
+ return[...p(open("problem"),"needs fixing","need fixing"),...p(open("cant_verify"),"can't be verified","can't be verified"),...p(open("needs_live"),"needs a live check","need a live check"),...p(open("dispute"),"is the partner's call","are the partner's call"),...p(open("cleared"),"holds up","hold up"),...p(done,"is settled","are settled")].join(" ")}
+/* The moment: the brief scrolls itself and stops at each citation until the team has really finished it. Scroll or click and it lets go. */
+function play(){P={shown:new Set(),hands:still,v:0,y:0,last:0,t:performance.now()};const box=$(".paper");box.scrollTop=0;if(innerWidth<=900)$(".wall").scrollIntoView({behavior:still?"auto":"smooth"});requestAnimationFrame(step)}
+function letgo(){if(P)P.hands=true}
+function step(now){if(!P)return;const box=$(".paper"),H=box.clientHeight,dt=Math.min(.05,(now-P.t)/1000);P.t=now;
+ const top=m=>m.getBoundingClientRect().top-box.getBoundingClientRect().top;
+ if(S.items.length){const L=S.items.filter(i=>!P.shown.has(i.id)).map(i=>({i,m:$(`mark[data-id="${i.id}"]`)})).sort((a,b)=>a.m&&b.m?top(a.m)-top(b.m):a.m?1:-1),x=L[0];
+  if(!L.length){if(!S.running&&now-P.last>900)return finish()}
+  else if(P.hands||!x.m){const d=L.filter(l=>!busy(l.i));if(d.length){d.forEach(l=>P.shown.add(l.i.id));P.last=now;draw()}}
+  else{const gap=Math.min(top(x.m)-H*.42,box.scrollHeight-H-box.scrollTop);P.v+=(Math.max(0,Math.min(box.scrollHeight/9.5,gap*2.6))-P.v)*Math.min(1,dt*7);P.y=Math.abs(P.y-box.scrollTop)>2?box.scrollTop:P.y;P.y+=P.v*dt;box.scrollTop=P.y;
+   if(!busy(x.i)&&top(x.m)<H*.62&&now-P.last>260){P.shown.add(x.i.id);P.last=now;fresh.add(x.i.id);draw()}}}
+ else if(!S.running&&S.started&&now-P.last>4000&&P.last)return finish();else P.last||=now;
+ requestAnimationFrame(step)}
+function finish(){const h=P?.hands;P=null;draw();if(!h)$("mark")?.scrollIntoView({block:"center",behavior:"smooth"})}
+async function api(path,d){const r=await fetch(path,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)}),j=await r.json();
+ if(j.error){const t=$("#toast");t.innerHTML=`<b>${esc(j.error)}</b>`+(j.list?.length?`<ul>${j.list.slice(0,6).map(x=>`<li>${esc(x)}</li>`).join("")}${j.list.length>6?`<li>and ${j.list.length-6} more</li>`:""}</ul>`:"");t.style.display="block";clearTimeout(t.h);t.h=setTimeout(()=>t.style.display="none",8000)}
+ await pull();return !j.error}
+const act=(kind,x={})=>api("/api/act",{role,kind,live,...x});
+async function pull(){try{const j=await(await fetch("/api/state?v="+(S?.v??""))).json();if(!j.same){const n=S&&S.run==j.run?S.log.length:0;S=j;const t=Date.now();if(S.running)S.log.slice(n).forEach(l=>lit[l.who]=t);draw();setTimeout(draw,950)}if(P&&(document.hidden||!S.started))finish()}catch(e){}}
+function agent(o,c){const d=S.doing[o[0]],n=S.log.filter(l=>l.who==o[0]&&l.kind!="start").length,t=d?(d.item?`#${d.item} `:"")+d.text:n?`${n} handoff${n>1?"s":""} logged`:"Ready";
+ return `<button class="ag ${c} ${d||Date.now()-lit[o[0]]<900?"on":""}" data-who="${o[0]}" title="${esc(t)}"><b>${o[1]}</b><i>${o[2]}</i>${c=="w"?`<span>${esc(t)}</span>`:""}</button>`}
+function draw(){
+ put("#title",esc(S.title));put("#say",esc(say()));
+ put("#roles",Object.entries(ROLES).map(([k,v])=>`<button data-role="${k}" aria-pressed="${k==role}">${v}</button>`).join(""));
+ put("#mode",`<button data-mode="0" aria-pressed="${!live}">Saved run</button><button data-mode="1" aria-pressed="${live}">Live</button>`);
+ const O=S.org,b=S.running||P;
+ put("#team",`<div><button class="btn main" data-act="start" ${b?"disabled":""}>${b?"Checking":S.started?"Check it again":"Check this brief"}</button><div class="mut">${S.running?(S.live?"Live: calling the model now":"Playing back a saved run"):`$${S.spent.toFixed(2)} of the $${S.cap.toFixed(2)} cap used`}</div></div>
+ <div class="org">${agent(O[0],"boss")}${O.filter(o=>o[3]=="chief").map(m=>agent(m,"boss")+O.filter(o=>o[3]==m[0]).map(o=>agent(o,"w")).join("")).join("")}</div>`);
+ brief();panel();fresh.clear()}
+function brief(){
+ const key=S.brief+S.items.map(i=>i.id+(i.original||i.citation)).join();
+ if(key!=lastBrief){lastBrief=key;let h=esc(S.brief.replace(/\\([_*\[\]()#.])/g,"$1"));
+ for(const i of S.items){const rx=new RegExp(esc(i.original||i.citation).replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/\s+/g,"\\s+"));
+  h=h.replace(rx,m=>`<mark tabindex="0" role="button" data-id="${i.id}">${m}</mark>`)}
+ $("#brief").innerHTML=h.split(/\n\s*\n/).map(p=>/^#/.test(p)?p.split("\n").map(l=>/^#/.test(l)?`<h2>${l.replace(/^#+\s*/,"")}</h2>`:`<p>${l}</p>`).join(""):`<p>${p.replace(/\*\*?/g,"")}</p>`).join("");$("#brief").offsetWidth}
+ for(const i of S.items){const m=$(`mark[data-id="${i.id}"]`),[c,t]=look(i);if(m){m.className=`c-${c} ${sel==i.id?"sel":""}`;m.title=t}}}
+const fixline=i=>S.running&&i.status=="problem"&&!i.fix?"The Fixer is looking for a fix.":i.status=="cleared"&&i.owner=="partner"?"Needs the partner to confirm it.":!i.fix||i.resolution?"":i.fix.kind=="remove"?(/failed the same check/.test(i.fix.why)?"New wording was tried and thrown out. Remove it.":"Remove this citation."):i.fix.kind=="reword"?"New wording passed the same checks.":`Use ${i.fix.citation} instead.`;
+function panel(){
+ const mine=S.items.filter(i=>i.owner==role&&seen(i));trace();
+ const T=[["todo",`Your turn (${mine.length})`],["all",`All (${S.items.length})`],["log","Activity"],["changes","Change list"],["proof","Test results"]];
+ put("#tabs",T.map(([k,v])=>`<button role="tab" data-tab="${k}" aria-selected="${tab==k}">${v}</button>`).join(""));
+ if(document.activeElement?.dataset?.draft&&sel)return;
+ const B={set innerHTML(h){put("#body",h)}},view=[tab,sel,role].join();if(view!=$("#body").view){$("#body").view=view;$("#body").scrollTop=0}
+ if(sel&&(tab=="todo"||tab=="all"))return B.innerHTML=detail(S.items.find(i=>i.id==sel));
+ const rows=l=>l.map(i=>{const[c,t]=look(i);return `<button class="row ${fresh.has(i.id)?"new":""}" data-id="${i.id}"><span class="mut">#${i.id}</span><span><b>${esc(i.case_name)}</b><u class="tag c-${c}">${t}.</u> ${seen(i)?esc(fixline(i)||i.stage):""}</span></button>`}).join("");
+ if(tab=="todo")B.innerHTML=(S.started?mine.length?rows(P?mine.reverse():mine):`<h3>${S.running||P?"Your list fills in here":"Nothing is waiting on you"}</h3><p class="mut">${S.running||P?"Items land here when a person has to step in.":["associate","paralegal","partner"].filter(r=>r!=role&&S.items.some(i=>i.owner==r)).map(r=>`The ${r} has ${S.items.filter(i=>i.owner==r).length}.`).join(" ")||"Every citation is closed."}</p>`:
+  `<p>This is the public filing from <i>Mata v. Avianca</i>, the case where 2 lawyers were sanctioned for citing cases an AI tool made up. Press <b>Check this brief</b> to put the team on it.</p><p class="mut">Or paste your own. It runs live and uses the real model.</p><input type="text" id="bt" placeholder="Brief title" data-draft="1"><textarea id="bx" rows="5" style="margin-top:8px" placeholder="Paste a brief. Public text only." data-draft="1"></textarea><div class="acts"><button class="btn" data-act="load">Use this brief</button></div>`)
+  +(S.started&&!P&&role=="partner"?signoff():"");
+ if(tab=="all")B.innerHTML=S.items.length?rows(S.items):`<p class="mut">Nothing yet. The Intake Clerk lists the citations when a check starts.</p>`;
+ if(tab=="log")B.innerHTML=S.log.length?`<h3>What each agent used</h3><div id="trace">${traceHtml}</div><h3 style="margin-top:20px">Every handoff, newest first</h3><div class="log">${S.log.filter(l=>l.kind!="start").slice().reverse().map(l=>`<span class="mut">${l.t}</span><b>${name(l.who)}</b><span class="${l.kind}">${l.item?`#${l.item} `:""}${esc(l.text)}</span>`).join("")}</div>`:`<p class="mut">Every handoff gets logged here: who did it, what they said, and who accepted it.</p>`;
+ if(tab=="changes"){const ch=S.items.filter(i=>i.resolution||i.claim!=i.original_claim);B.innerHTML=`<h3>What to change in the brief</h3><p class="mut">The agents never edit the brief. This is the list for the associate to make the edits from.</p>`+(ch.length?ch.map(i=>`<div class="box"><b>#${i.id} ${esc(i.case_name)}, ${esc(i.citation)}</b><br>${i.resolution?`${esc(i.resolution.action[0].toUpperCase()+i.resolution.action.slice(1))} (${ROLES[i.resolution.by]})${i.resolution.note?`: ${esc(i.resolution.note)}`:""}`:`New wording: ${esc(i.claim)}`}</div>`).join(""):"<p>No changes yet.</p>")+(S.signed?`<p class="tag c-green" >Signed off by the partner, ${esc(S.signed)}</p>`:"")}
+ if(tab=="proof"){const s=(k,f)=>proof.reduce((a,p)=>a+(p[k][f]||0),0),n=proof.length;B.innerHTML=`<h3>The team against 1 agent</h3><p>Same model, same 14 claims about real cases: 7 accurate, 7 wrong. ${n} runs each.</p><table><tr><th></th><th>Team</th><th>1 agent</th></tr>
+  <tr><td>Wrong claims stopped</td><td><b>${s("team","wrong_stopped")} of ${7*n}</b></td><td>${s("single","wrong_stopped")} of ${7*n}</td></tr><tr><td>Accurate claims cleared</td><td>${s("team","good_cleared")} of ${7*n}</td><td>${s("single","good_cleared")} of ${7*n}</td></tr>
+  <tr><td>Evidence that's really in the opinion</td><td>Checked by code, every time</td><td>${s("single","real_passages")} of ${14*n}</td></tr><tr><td>Average cost per run</td><td>$${(s("team","cost")/n).toFixed(3)}</td><td>$${(s("single","cost")/n).toFixed(3)}</td></tr></table>
+  <p class="mut">This is a small test: 7 opinions, with claims and an answer key written for this test with AI help. No attorney has reviewed them. A gap of ${s("team","wrong_stopped")-s("single","wrong_stopped")} in ${7*n} could be luck.</p>`}}
+let traceHtml="",traceV=-1;
+async function trace(){if(tab!="log"||traceV==S.v)return;traceV=S.v;const n={chief_of_staff:"Chief of Staff",intake_clerk:"Intake Clerk",reader:"Reader",opposing_counsel:"Opposing Counsel",fixer:"Fixer"},k=x=>x==null?"":x.toLocaleString();
+ const r=await(await fetch("/api/trace")).json();traceHtml=`<table><tr><th>Agent</th><th>Calls</th><th>Tokens in</th><th>Tokens out</th><th>Tool uses</th><th>Avg secs</th><th>Cost</th></tr>${r.map(a=>`<tr><td>${n[a.agent]}</td><td>${a.calls}</td><td>${k(a.tokens_in)}</td><td>${k(a.tokens_out)}</td><td>${a.tool_calls||""}</td><td>${a.seconds??""}</td><td>$${a.cost.toFixed(4)}</td></tr>`).join("")}</table><p class="mut">${S.live?"From this live run.":"Numbers from when the saved run was recorded."}</p>`;const t=$("#trace");if(t)t.innerHTML=traceHtml}
+function signoff(){const t=S.trust;return `<div class="box"><h3>Sign-off</h3>${S.signed?`<p class="tag c-green">Signed off ${esc(S.signed)}</p>`:`<p class="mut">${S.blockers.length?`${S.blockers.length} thing${S.blockers.length>1?"s":""} still open.`:"Everything is closed."}</p><button class="btn main" data-act="signoff">Sign off on the citations</button>`}</div>
+ <div class="box"><h3>How much the team is trusted</h3><p>${t.level==1?"Level 1: you confirm every citation the team clears.":"Level 2: you confirm 1 in 5."}</p><p class="mut">${t.confirmed} of ${S.earn} confirmed, ${t.overruled} overruled. Spot checks unlock at ${S.earn} with 0 overruled.</p><button class="btn" data-act="level" data-level="${t.level==1?2:1}">${t.level==1?"Switch to spot checks":"Go back to confirming everything"}</button></div>`}
+function detail(i){const[c,t]=look(i),e=i.evidence,f=i.fix,mine=i.owner==role;
+ const say=(w,x)=>x?`<h4>${w}: ${x.verdict.replaceAll("_"," ")}</h4><blockquote>${esc(x.passage)}</blockquote><div>${esc(x.reason)}</div>`:"";
+ const note=p=>`<textarea rows="2" id="note" data-draft="1" placeholder="${p}">${esc(drafts["n"+i.id])}</textarea>`;
+ let a="";
+ if(i.owner=="agents")a="";
+ else if(role=="associate"&&(mine||!i.resolution)){a=(f&&mine?`<h4>Suggested fix</h4>${f.kind=="reword"?`<blockquote>${esc(f.claim)}</blockquote>`:f.kind=="replace_citation"?`<b>${esc(f.case_name)}, ${esc(f.citation)}</b>`:"<b>Remove this citation.</b>"}<div>${esc(f.why)}</div><div class="acts"><button class="btn main" data-act="accept_fix">${f.kind=="remove"?"Remove it":"Use this and check it again"}</button>${f.kind!="remove"?`<button class="btn" data-act="remove">Remove it instead</button>`:""}</div>`:mine?`<div class="acts"><button class="btn" data-act="remove">Remove this citation</button></div>`:"")+
+  `<h4>Or write the claim yourself</h4><textarea rows="3" id="claim" data-draft="1">${esc(drafts["c"+i.id]??i.claim)}</textarea><div class="acts"><button class="btn" data-act="edit">Save and check it again</button></div>${live?"":`<div class="mut" style="margin-top:6px">New wording needs the Live setting.</div>`}`}
+ else if(mine&&role=="paralegal")a=`<h4>Look it up by hand</h4>${note("Where did you find it? For example: Westlaw, pulled the opinion, right case.")}<div class="acts"><button class="btn main" data-act="found">I found it</button><button class="btn" data-act="remove">It doesn't exist, remove it</button></div>`;
+ else if(mine&&i.status=="dispute")a=`<h4>Your ruling</h4>${note("Why? This goes in the record.")}<div class="acts"><button class="btn main" data-act="allow">Keep it</button><button class="btn" data-act="remove">Remove it</button></div>`;
+ else if(mine)a=`<h4>Do you agree with the team?</h4>${note("If not, what did it get wrong?")}<div class="acts"><button class="btn main" data-act="confirm">Yes, confirm it</button><button class="btn" data-act="overrule">No, send it back</button></div>`;
+ else if(i.owner)a=`<p class="mut">Waiting on the ${i.owner}.</p>`;
+ return `<button class="btn" data-back="1">Back to the list</button><h3 style="margin:18px 0 2px">#${i.id} ${esc(i.case_name)}</h3><div>${esc(i.citation)}. <u class="tag c-${c}">${t}</u></div>
+ <h4>What the brief claims</h4><div>${esc(i.claim)}</div>${i.lookup?`<h4>Librarian</h4><div>${esc(i.lookup.why)} ${i.lookup.url?`<a href="${esc(i.lookup.url)}" target="_blank" rel="noopener">See the source</a>`:""}</div>`:""}
+ ${i.quote&&i.lookup?.found=="yes"?`<h4>Quote Checker</h4><div>${i.problems.some(p=>p.startsWith("The quote"))?"The quote in the brief isn't in the opinion.":"The quote matches the opinion word for word."}</div>`:""}
+ ${e?say("Reader",e.reader)+say("Opposing Counsel",e.opposing):""}${i.resolution?`<div class="box"><b>${esc(i.resolution.action[0].toUpperCase()+i.resolution.action.slice(1))}</b>${i.resolution.note?`: ${esc(i.resolution.note)}`:""}</div>`:""}${a?`<div class="box">${a}</div>`:""}`}
+document.addEventListener("input",e=>{if(e.target.id=="claim")drafts["c"+sel]=e.target.value;if(e.target.id=="note")drafts["n"+sel]=e.target.value});
+document.addEventListener("keydown",e=>{if(e.target.tagName=="MARK"&&(e.key=="Enter"||e.key==" ")){e.preventDefault();e.target.click()}});
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-role],[data-mode],[data-tab],[data-id],[data-back],[data-who],[data-act],#reset");if(!b)return;$("#toast").style.display="none";const d=b.dataset;if(d.id||d.tab||d.role)letgo();
+ if(b.id=="reset"){sel=null;tab="todo";drafts={};live=false;P=null;$(".paper").scrollTop=0;return api("/api/reset",{})}
+ if(d.role){role=d.role;sel=null;tab="todo"}else if(d.mode)live=d.mode=="1";else if(d.tab){tab=d.tab;sel=null}
+ else if(d.id){sel=+d.id;if(tab!="todo")tab="all";draw();const m=$("mark.sel"),P=$(".paper");if(m&&b.tagName!="MARK")P.scrollTop+=m.getBoundingClientRect().top-P.getBoundingClientRect().top-P.clientHeight/3}else if(d.back)sel=null;
+ else if(d.who){const p=await(await fetch("/api/playbook/"+d.who)).json(),D=$("#dlg");D.innerHTML=`<pre>${esc(p.text||({m_auth:"Authorities Manager\n\nRules in code. Sends the Intake Clerk's list back if a citation isn't in the brief as written or one is missing. Accepts a lookup only if the right case starts on the cited page.",m_sub:"Substance Manager\n\nRules in code. Accepts a finding only if its passage is in the opinion word for word. When the Reader and Opposing Counsel disagree, the Reader gets 1 second look, then it goes to the partner.",m_fix:"Repairs Manager\n\nRules in code. Every suggested fix goes back through the same checks. One that fails gets thrown out.",librarian:"Librarian\n\nPlain code. Looks up the volume and page in Harvard's Caselaw Access Project and compares both sides of the case name. Coverage ends by 2020.",quotes:"Quote Checker\n\nPlain code. Compares the quote with the opinion word for word."})[d.who]).replace(/^#+ (.*)$/gm,"<b>$1</b>")}</pre><button class="btn">Close</button>`;D.showModal();D.querySelector("button").onclick=()=>D.close();return}
+ else if(d.act){const x={id:sel,note:$("#note")?.value,claim:$("#claim")?.value};
+  if(d.act=="load"){if(await api("/api/brief",{title:$("#bt").value,text:$("#bx").value})){live=true;document.activeElement?.blur()}}
+  else if(d.act=="start"){sel=null;tab="todo";if(await act("start"))play()}
+  else if(d.act=="level")await act("level",{level:+d.level});
+  else if(await act(d.act,x)){delete drafts["n"+x.id];delete drafts["c"+x.id];if(d.act!="signoff"&&!["accept_fix","edit"].includes(d.act))sel=null}}
+ document.activeElement?.blur();draw()});
+for(const e of["wheel","touchstart"])$(".paper").addEventListener(e,letgo,{passive:true});
+function wall(){const c=$("canvas"),x=c.getContext("2d"),w=c.width=c.clientWidth,h=c.height=c.clientHeight;let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;for(let k=0;k<w*h/26;k++){x.fillStyle=r()>.5?"rgba(214,226,220,.07)":"rgba(0,0,0,.13)";x.fillRect(r()*w,r()*h,1+r()*2,1+r()*3)}}wall();addEventListener("resize",wall);
+fetch("/api/proof").then(r=>r.json()).then(p=>{proof=p;pull();setInterval(pull,500)});
+</script></body></html>

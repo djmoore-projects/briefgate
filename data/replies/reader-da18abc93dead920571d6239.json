@@ -1,0 +1,8 @@
+{
+ "cost": 0.0017678000000000001,
+ "answer": {
+  "passage": "We therefore hold that recovery for a personal injury suffered \"on board [an] aircraft or in the course of any of the operations of embarking or disembarking,\" Art. 17, 49 Stat. 3018, if not allowed under the Convention, is not available at all.",
+  "reason": "The court held that when a passenger's personal injury claim fails under the Convention, local law remedies are unavailable, so the claim cannot proceed under state tort law. The brief's claim is the opposite of this holding.",
+  "verdict": "does_not_support"
+ }
+}

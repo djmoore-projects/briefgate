@@ -1,0 +1,31 @@
+{
+ "cost": 0.0008422,
+ "tin": 3842,
+ "tout": 916,
+ "ms": 6435,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Peterson v. Iran Air",
+    "citation": "905 F. Supp. 2d 121"
+   },
+   "result": "no: That page belongs to a different case: United States v. ISS Marine Services, Inc."
+  },
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Peterson v. Iran Air",
+    "citation": "905 F. Supp. 2d 121 (D.D.C. 2012)"
+   },
+   "result": "no: That page belongs to a different case: United States v. ISS Marine Services, Inc."
+  }
+ ],
+ "answer": {
+  "kind": "remove",
+  "case_name": "Peterson v. Iran Air",
+  "citation": "905 F. Supp. 2d 121",
+  "claim": "State courts have concurrent jurisdiction over claims arising out of an international airline accident under the Montreal Convention, and the plaintiff was not required to bring the claim in federal court.",
+  "why": "The reporter page 905 F. Supp. 2d 121 holds United States v. ISS Marine Services, Inc., and I could not confirm any case named Peterson v. Iran Air at that or another citation, so no replacement can be verified."
+ }
+}

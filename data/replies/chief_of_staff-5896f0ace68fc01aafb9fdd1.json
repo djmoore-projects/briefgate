@@ -1,0 +1,77 @@
+{
+ "cost": 0.0007767999999999999,
+ "tin": 2363,
+ "tout": 1081,
+ "ms": 4933,
+ "tools": [],
+ "answer": {
+  "goal": "The brief rests on thirteen citations about motion-to-dismiss standards, state-court jurisdiction over international airline claims, and tolling of the Montreal and Warsaw Convention limitations periods, and each must be checked so the partner knows the argument will hold before signing.",
+  "assignments": [
+   {
+    "id": 1,
+    "priority": 2,
+    "watch_for": "Confirm the quoted standard on accepting well-pleaded facts while not accepting legal conclusions matches the reporter page cited, 556 U.S. 662."
+   },
+   {
+    "id": 2,
+    "priority": 2,
+    "watch_for": "Confirm the reporter citation 419 F.3d 1058 resolves to a case with this name and that the cited language on inferences and anticipating defenses appears there."
+   },
+   {
+    "id": 3,
+    "priority": 1,
+    "watch_for": "Confirm the 2013 IL App (1st) 111279-U citation exists and that it is an unpublished order, and check whether the concurrent-jurisdiction holding is stated as the brief describes."
+   },
+   {
+    "id": 4,
+    "priority": 1,
+    "watch_for": "Confirm 905 F. Supp. 2d 121 exists under this caption and that it holds state courts have concurrent jurisdiction under the Montreal Convention."
+   },
+   {
+    "id": 5,
+    "priority": 2,
+    "watch_for": "Confirm 360 N.J. Super. 360 exists and that the brief's claim about a plaintiff's forum choice matches what the opinion says."
+   },
+   {
+    "id": 6,
+    "priority": 2,
+    "watch_for": "Confirm the Westlaw cite 2019 WL 4639462 resolves to this Texas decision and that the facts (Amsterdam to Atlanta, Texas injuries) match the brief."
+   },
+   {
+    "id": 7,
+    "priority": 2,
+    "watch_for": "Confirm the Westlaw cite 2017 WL 2418825 resolves to this Georgia decision and that the registered-agent and business-presence findings match the brief."
+   },
+   {
+    "id": 8,
+    "priority": 1,
+    "watch_for": "Confirm 925 F.3d 1339 exists under this caption and that it actually holds Montreal Convention limitations are tolled during bankruptcy, and that it relies on Zicherman as described."
+   },
+   {
+    "id": 9,
+    "priority": 2,
+    "watch_for": "Confirm 391 U.S. 593 exists and that the quoted statement on federal law governing the automatic stay's tolling effect is in the opinion."
+   },
+   {
+    "id": 10,
+    "priority": 1,
+    "watch_for": "Confirm 516 F.3d 1237 exists and that it holds the automatic stay tolled the Warsaw limitations period until the stay lifted, as the brief states."
+   },
+   {
+    "id": 11,
+    "priority": 3,
+    "watch_for": "Confirm 525 U.S. 155 exists and that the description of Montreal Convention purposes matches the opinion's discussion of the convention."
+   },
+   {
+    "id": 12,
+    "priority": 1,
+    "watch_for": "Confirm 174 F.3d 366 exists and that it says the automatic stay may toll Warsaw limitations, and that the brief's statement that Warsaw has no tolling provision is supported."
+   },
+   {
+    "id": 13,
+    "priority": 1,
+    "watch_for": "Confirm 821 F.2d 1147 exists under this caption and that its holding on automatic-stay tolling under Warsaw matches the brief's wording."
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "cost": 0.0056203,
+ "tin": 55428,
+ "tout": 155,
+ "ms": 975,
+ "tools": [],
+ "answer": {
+  "passage": "We therefore hold that a federal court sitting in a diversity action is required to apply the federal law of forum non conveniens when addressing motions to dismiss a plaintiff's case to a foreign forum.",
+  "reason": "The en banc majority expressly holds this, and the Reader's quoted passage is verbatim from the majority's Erie section. The claim accurately tracks that holding, so the Reader's verdict of supports is correct.",
+  "verdict": "supports"
+ }
+}

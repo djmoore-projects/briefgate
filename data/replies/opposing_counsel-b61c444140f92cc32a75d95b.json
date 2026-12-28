@@ -1,0 +1,8 @@
+{
+ "cost": 0.0006658,
+ "answer": {
+  "passage": "We reject Doe's equal protection challenge under rational basis review.",
+  "reason": "The Reader's verdict is right: the Ninth Circuit reversed the district court's judgment for Doe, upheld the abortion funding limit under rational basis review, and rejected the APA claim too, so the claim that it affirmed for the plaintiff and struck the limit down is not supported.",
+  "verdict": "does_not_support"
+ }
+}

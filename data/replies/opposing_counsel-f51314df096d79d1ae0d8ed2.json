@@ -1,0 +1,8 @@
+{
+ "cost": 0.0055999000000000005,
+ "answer": {
+  "passage": "We agree with the district court's conclusion that no alternative forum was available.",
+  "reason": "The Fifth Circuit affirmed the denial of Pan American's forum non conveniens motion and kept the cases in Louisiana, so the claim that the court sent the claims to Uruguay is contradicted by the holding.",
+  "verdict": "does_not_support"
+ }
+}

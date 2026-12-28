@@ -1,0 +1,8 @@
+{
+ "cost": 0.0011074000000000001,
+ "answer": {
+  "passage": "The other alternative, and the only one we think realistic, is to believe that \u201cdommage\u201d means (as it does in French legal usage) \u201clegally cognizable harm,\u201d but that Article 17 leaves it to adjudicating courts to specify what harm is cognizable.",
+  "reason": "The Court holds the Convention does not itself define compensable harm and that domestic law, selected by forum choice-of-law rules, determines it, so the claim is contradicted. The Reader's verdict is correct, and this passage supports it as the court's own holding.",
+  "verdict": "does_not_support"
+ }
+}

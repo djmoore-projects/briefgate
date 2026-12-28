@@ -1,0 +1,12 @@
+{
+ "cost": 0.0002883,
+ "tin": 2048,
+ "tout": 167,
+ "ms": 999,
+ "tools": [],
+ "answer": {
+  "passage": "The Court of Appeals erred in refusing to stay its hand. The state law issue which is crucial in this case is one of vital concern in the arid State of New Mexico, where water is one of the most valuable natural resources.",
+  "reason": "The opinion is about abstention and staying a federal action pending state-court resolution of a state constitutional question; it never mentions the automatic stay or its tolling effect on limitations periods. Nothing in the opinion supports the claim.",
+  "verdict": "does_not_support"
+ }
+}

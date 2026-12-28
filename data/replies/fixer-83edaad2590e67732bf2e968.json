@@ -1,0 +1,31 @@
+{
+ "cost": 0.0006816,
+ "tin": 3596,
+ "tout": 644,
+ "ms": 3570,
+ "tools": [
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Ehrlich v. American Airlines, Inc.",
+    "citation": "360 N.J. Super. 257"
+   },
+   "result": "no: That page belongs to a different case: Claffey v. Claffey."
+  },
+  {
+   "name": "find_case",
+   "input": {
+    "case_name": "Ehrlich v. American Airlines, Inc.",
+    "citation": "360 N.J. Super. 360"
+   },
+   "result": "no: That page belongs to a different case: State v. Buscham."
+  }
+ ],
+ "answer": {
+  "kind": "remove",
+  "case_name": "Ehrlich v. American Airlines, Inc.",
+  "citation": "360 N.J. Super. 360",
+  "claim": "State courts have jurisdiction and concurrent jurisdiction over claims arising out of international airline accidents, and the plaintiff was entitled to choose the forum.",
+  "why": "Neither 360 N.J. Super. 360 (which is State v. Buscham) nor 360 N.J. Super. 257 (which is Claffey v. Claffey) is printed with Ehrlich, so I could not find a real case to substitute."
+ }
+}
