@@ -3,6 +3,8 @@ updates:
   - package-ecosystem: pip
     directory: /
     schedule: { interval: monthly }
+    groups: { python: { patterns: ["*"] } }
+    ignore: [{ dependency-name: "*", update-types: ["version-update:semver-major"] }]  # major versions get upgraded by hand
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
