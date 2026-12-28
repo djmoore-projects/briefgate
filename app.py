@@ -1,5 +1,5 @@
 """The shared board. One brief at a time, one state for everyone who has the page open. Run: python app.py, then http://127.0.0.1:8770"""
-import asyncio, base64, hashlib, json, logging, os, re, time
+import asyncio, base64, hashlib, json, logging, os, time
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -215,7 +215,7 @@ async def proof(request):
 
 
 PAGE = (HERE / "app.html").read_text()
-SCRIPT = base64.b64encode(hashlib.sha256(re.search(r"<script>(.*?)</script>", PAGE, re.S)[1].encode()).digest()).decode()
+SCRIPT = base64.b64encode(hashlib.sha256(PAGE.split("<script>")[1].split("</script>")[0].encode()).digest()).decode()
 HEADERS = {  # only the page's own script can run, and it can only talk to this server
     "Content-Security-Policy": f"default-src 'none'; script-src 'sha256-{SCRIPT}'; connect-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
                                "font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
